@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Compiled binaries and executables
+*.out
+*.exe
+*.app
+*.dSYM/
+
+# Object and static/shared libraries
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+
+# CMake / build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+Makefile
+
+# Temporary/editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Local test outputs
+output
+output*
+a.out
